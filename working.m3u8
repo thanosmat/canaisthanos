@@ -1,0 +1,22 @@
+#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/Brazil.png",CNN BRASIL
+http://hostengine.live/live/Phillips/Phillips/289851.m3u8
+#EXTINF:-1 tvg-logo="https://logo.m3uassets.com/cnnbrasil.png",CNN BRASIL
+http://omegaxpro.com:80/live/Odell/Odell/722650.m3u8
+#EXTINF:-1 tvg-logo="https://logo.m3uassets.com/globonews.png",GLOBO NEWS
+http://omegaxpro.com:80/live/Odell/Odell/722692.m3u8
+#EXTINF:-1,BR - GNT HEVC
+http://100main.cc:80/samira2026/WG44E0E/1028429
+#EXTINF:-1,BR - GNT HD
+http://100main.cc:80/samira2026/WG44E0E/76231
+#EXTINF:-1,BR - GLOBO NEWS FHD
+http://100main.cc:80/samira2026/WG44E0E/1028392
+#EXTINF:-1,BR - GLOBO NEWS HD
+http://100main.cc:80/samira2026/WG44E0E/76241
+#EXTINF:-1,BR - GLOBO NEWS HD
+http://100main.cc:80/samira2026/WG44E0E/1028389
+#EXTINF:-1,BR - MULTI SHOW FHD
+http://100main.cc:80/samira2026/WG44E0E/1028532
+#EXTINF:-1,BR - MULTISHOW HD
+http://100main.cc:80/samira2026/WG44E0E/76296
+#EXTINF:-1,BR -  CNN BRASIL HD
+http://100main.cc:80/samira2026/WG44E0E/1028498
